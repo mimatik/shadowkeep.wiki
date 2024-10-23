@@ -27,9 +27,10 @@
 
 ### Speciální konstrukce a klíčová slova
 
-- **Magic Methods** (magické metody) 
+- **Magic Methods** [dunder] (magické metody) 
 - **Decorator** (dekorátor)
 - **`self`**
+- **`*args`**, **`**kwargs`**
 
 ### Práce s Pythonem - balíčky, knihovny, soubory a adresáře
 
